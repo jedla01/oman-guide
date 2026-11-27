@@ -5,26 +5,31 @@ nav_group: days
 permalink: /8den/
 nav_order: 9
 ---
-# Den 8 — Maskat a noční odlet
+# Den 8 — Velká mešita, starý Maskat a noční odlet
 
 **Datum:** sobota 20. března 2027  
-**Plánovaný nocleh:** letiště MCT — odlet v noci na 21. 3.
+**Plánovaný nocleh:** Seeb / Maskat do odjezdu na MCT<br>
+**Auto:** přibližně **110 km / 1 h 30 min**
 
-Odpočinkový den v Maskatu, poté vrácení auta a noc na letišti před letem **PC831 ve 04:15 dne 21. 3.** [Rozpis letů]({{ '/' | relative_url }}#letenky).
+Velká mešita sultána Kábuse je první bod dne. Přijet kolem 08:00 a před cestou ověřit aktuální turistické návštěvní hodiny; páteční návštěva pro turisty nebývá možná. Večer vrácení auta a přesun na letiště před odletem **PC831 ve 04:15 dne 21. 3.**
 
 ## Program
 
 | Část dne | Návrh |
 | --- | --- |
-| Ráno a odpoledne | Maskat: Al Alam Palace zvenku, pevnosti Al Jalali a Al Mirani, procházka po okolí |
-| Večer | Vrácení auta na letišti MCT a přesun na letiště |
-| Noc | Zázemí na letišti do odletu v 04:15 |
+| Ráno | [Velká mešita sultána Kábuse](https://www.google.com/maps/search/?api=1&query=Sultan+Qaboos+Grand+Mosque+Muscat) — vstup a oděv ověřit před cestou |
+| Dopoledne / odpoledne | [Al Alam Palace](https://www.google.com/maps/search/?api=1&query=Al+Alam+Palace+Muscat) zvenku, Al Jalali a Al Mirani z okolí |
+| Večer | Palivo, fotodokumentace auta, vrácení podle instrukcí půjčovny; odjezd na MCT přibližně 00:45–01:00 |
+
+![Velká mešita sultána Kábuse]({{ '/assets/images/sultan-qaboos-mosque.jpg' | relative_url }})
+*Velká mešita sultána Kábuse. [Foto: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Muscat,_moschea_del_sultano_qaboos,_cortile,_volta_decorata.jpg)*
 
 ## K doplnění a ověření
 
-- [ ] Potvrdit čas a přesné místo vrácení auta Sixt na letišti MCT.
-- [ ] Naplánovat zázemí mezi vrácením auta a nočním odletem.
-- [ ] Ověřit přístupnost okolí paláce a pevností v den návštěvy.
+- [ ] Ověřit aktuální turistickou návštěvní dobu a pravidla mešity.
+- [ ] Dress code: muži dlouhé kalhoty; ženy dlouhé rukávy, dlouhé kalhoty/šaty a šátek.
+- [ ] Potvrdit přesné vrácení auta a postup mimo otevírací dobu.
+- [ ] Před vrácením nafotit auto ze všech stran a zkontrolovat depozit.
 
 ## Rezervace a poznámky
 

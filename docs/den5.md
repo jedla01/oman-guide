@@ -5,27 +5,29 @@ nav_group: days
 permalink: /5den/
 nav_order: 6
 ---
-# Den 5 — Wadi Shab, Fins Beach a Bandar Khairan
+# Den 5 — Wadi Shab, Fins Beach a Bimmah
 
 **Datum:** středa 17. března 2027  
-**Plánovaný nocleh:** u pobřeží — doplnit
+**Plánovaný nocleh:** oblast Bimmah / Qurayyat — přesný mapový pin doplnit<br>
+**Auto:** přibližně **125 km / 1 h 42 min** do Bimmah
 
-Pobřežní den s Wadi Shab; Fins Beach, Bimmah Sinkhole a Bandar Khairan jsou zastávky podle času a zvolené aktivity.
+Wadi Shab je hlavní aktivita dne. Bandar Al Khairan sem nepatří: lodní, šnorchlovací nebo kajakový program je přesunutý na samostatný den 6.
 
 ## Program
 
 | Část dne | Návrh |
 | --- | --- |
-| Ráno | Wadi Shab: krátká loďka přes řeku, poté 40–60 minut chůze kaňonem |
-| Dopoledne | Tůně a koupání; volitelně plavání ke skryté jeskyni s vodopádem |
-| Odpoledne | Fins Beach a Bimmah Sinkhole; případně výlet lodí, šnorchlování nebo kajaky v Bandar Khairan |
-| Večer | Ubytování u pobřeží |
+| Ráno | [Wadi Shab](https://www.google.com/maps/search/?api=1&query=Wadi+Shab+Oman): loďka přes řeku, pak 40–60 min chůze jedním směrem |
+| Dopoledne | Tůně a koupání; ke skryté jeskyni s vodopádem se plave |
+| Odpoledne | [Fins Beach](https://www.google.com/maps/search/?api=1&query=Fins+Beach+Oman) a [Bimmah Sinkhole](https://www.google.com/maps/search/?api=1&query=Bimmah+Sinkhole+Oman) |
+| Večer | Ubytování u pobřeží, nejlépe Bimmah / Qurayyat |
+
+![Wadi Shab]({{ '/assets/images/wadi-shab.jpg' | relative_url }})
+*Wadi Shab. [Foto: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wadi_Shab,_Oman.jpg)*
 
 ## K doplnění a ověření
 
-- [ ] Rozhodnout, zda po Wadi Shab vyjde Bandar Khairan, nebo zvolit jen Fins Beach a Bimmah.
-- [ ] Ověřit dostupnost lodního výletu v Bandar Khairan.
-- [ ] Vybrat pobřežní ubytování.
+- [ ] Potvrdit přesnou polohu pobřežního ubytování a neplánovat večerní dojezd do Seebu.
 - [ ] Přibalit boty do vody, plavky, vodu a vodotěsný obal na telefon.
 
 ## Rezervace a poznámky

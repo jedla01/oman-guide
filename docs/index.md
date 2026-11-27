@@ -8,7 +8,7 @@ nav_order: 1
 
 **Pracovní plán — letenky v tarifu Saver jsou zakoupené; auto, ubytování a aktivity nejsou rezervované.**
 
-[Letenky](#letenky) · [Půjčení auta](#auto) · [Program](#program-po-dnech) · [Checklist](#checklist)
+[Letenky](#letenky) · [Půjčení auta](#auto) · [Kilometry](#kilometry-a-realnost-planu) · [Program](#program-po-dnech) · [Prakticky]({{ '/prakticke-informace/' | relative_url }}) · [Checklist](#checklist)
 
 ## Základní přehled
 
@@ -16,7 +16,7 @@ nav_order: 1
 | --- | --- |
 | Cesta | 12.–21. 3. 2027; odlet z Prahy 12. 3., přílet do Prahy 21. 3. |
 | Délka | 10 kalendářních dnů cesty, 8 dní programu, 7 nocí |
-| Trasa | Maskat → Nizwa / Tanuf → Jebel Shams → Jebel Akhdar → Wadi Bani Khalid → Sur / Ras Al Jinz → pobřeží → Maskat → Daymaniyat → Maskat |
+| Trasa | Maskat → Nizwa / Tanuf → Jebel Shams → Jebel Akhdar → Wadi Bani Khalid → Ras Al Hadd → Wadi Shab / Bimmah → Bandar Al Khairan → Maskat → Daymaniyat |
 | Účastníci | Veronika Weissová<br>Pavel Jedlička<br>Andrea Pryszczová<br>Radek Meduna<br>Pavlína Medunová |
 | Zbývající rozpočet | Doplnit |
 
@@ -56,29 +56,35 @@ Výběr konkrétních sedadel je poměrně drahý. Pokud si za něj nepřiplatí
 
 ## Půjčení auta {#auto}
 
-**Předběžně nalezená nabídka — rezervace nepotvrzená.**
-
-**Preferujeme auto s pohonem 4×4. Suzuki Vitara je nejlevnější menší varianta z nalezených nabídek.**
+**Preferovaná nabídka — rezervace nepotvrzená.** NAB předběžně potvrdil, že **Nissan X-Trail 2.5 L 4WD nebo srovnatelný vůz** je vhodný a povolený pro Jebel Akhdar.
 
 <table class="key-value-table">
   <tbody>
-    <tr><th scope="row">Půjčovna</th><td>Sixt</td></tr>
-    <tr><th scope="row">Auto</th><td>Suzuki Vitara 4×4 nebo podobné SUV</td></tr>
-    <tr><th scope="row">Počet míst</th><td>5</td></tr>
-    <tr><th scope="row">Převodovka</th><td>Automatická</td></tr>
-    <tr><th scope="row">Zavazadla</th><td>4 zavazadla k odbavení</td></tr>
-    <tr><th scope="row">Kilometry</th><td>Bez omezení ujeté vzdálenosti</td></tr>
-    <tr><th scope="row">Pobočka</th><td>Mezinárodní letiště Maskat (MCT), v terminálu</td></tr>
-    <tr><th scope="row">Plánované vyzvednutí</th><td>13. 3. 2027 v 07:00 — potvrdit u nové nabídky</td></tr>
-    <tr><th scope="row">Plánované vrácení</th><td>20. 3. 2027 ve 20:00 — potvrdit u nové nabídky</td></tr>
-    <tr><th scope="row">Délka pronájmu</th><td>8 dní</td></tr>
-    <tr><th scope="row">Cena za celé auto na 8 dní</th><td><strong>14 061 Kč — bez pojištění s plným krytím</strong></td></tr>
-    <tr><th scope="row">Zrušení</th><td>Zdarma</td></tr>
-    <tr><th scope="row">Hodnocení pobočky</th><td>8,6 — skvělé; 200+ recenzí</td></tr>
+    <tr><th scope="row">Půjčovna</th><td>NAB Rent A Car</td></tr>
+    <tr><th scope="row">Auto</th><td>Nissan X-Trail 2.5 L 4WD nebo srovnatelný</td></tr>
+    <tr><th scope="row">Předběžná cena</th><td>185,540 OMR za 7 dní včetně DPH; nabídka není finální rezervace</td></tr>
+    <tr><th scope="row">Ještě potvrdit</th><td>časné převzetí na MCT 13. 3., vrácení ve městě 20. 3., neomezené km, CDW, druhý řidič a přesnou celkovou cenu</td></tr>
+    <tr><th scope="row">Proč 4×4</th><td>Jebel Akhdar; ověřit i pravidla pro všechny nezpevněné úseky</td></tr>
   </tbody>
 </table>
 
-Cenu plného pojistného krytí, odkaz na nabídku a podmínky pro hory a pouštní kemp ještě ověříme. Před rezervací ověříme prostor pro všechny cestující a zavazadla.
+## Kilometry a realnost plánu
+
+Odhad je silniční vzdálenost mezi body programu; nezahrnuje hledání ubytování, parkování a místní zajížďky. **Hlavní plán má přibližně 1 380 km; reálně počítejte s 1 450–1 550 km.**
+
+| Den | Hlavní trasa | Odhad km | Čistý čas řízení |
+| --- | --- | ---: | ---: |
+| So 13. 3. | MCT – Oman Across Ages – Jabrin – Bahla – Tanuf | 237 | 3 h 03 min |
+| Ne 14. 3. | Tanuf – Jebel Shams – Al Hamra – Tanuf | 145 | 3 h 37 min |
+| Po 15. 3. | Tanuf – Jebel Akhdar – Birkat Al Mouz – Tanuf | 190 | 3 h 01 min |
+| Út 16. 3. | Tanuf – Wadi Bani Khalid – Sur – Ras Al Hadd | 358 | 5 h 47 min |
+| St 17. 3. | Ras Al Hadd – Wadi Shab – Fins – Bimmah | 125 | 1 h 42 min |
+| Čt 18. 3. | Bimmah / Qurayyat – Bandar Al Khairan – Seeb | ≈175 | ≈2 h 35 min |
+| Pá 19. 3. | Seeb – Al Mouj Marina – Seeb | 21 | 20 min |
+| So 20. 3. | Seeb – Grand Mosque – Al Alam – Seeb | ≈110 | ≈1 h 30 min |
+| Ne 21. 3. | Seeb – MCT | 21 | 29 min |
+
+> **Nejnáročnější je úterý 16. 3.** Odjezd z Tanufu nejpozději kolem 06:30. Ve Wadi Bani Khalid držet program na 2–3 hodiny a Sur jen jako krátkou zastávku, aby zbyl čas na Ras Al Jinz.
 
 ## Program po dnech
 
@@ -86,27 +92,25 @@ Konkrétní hotely a aktivity zatím nejsou rezervované. Podrobný plán otevř
 
 | Den | Datum | Plánovaný nocleh | Hlavní program |
 | --- | --- | --- | --- |
-| [Den 1]({{ '/1den/' | relative_url }}) | sobota 13. 3. | Tanuf / Nizwa | Nizwa, Jabreen, Bahla a Oman Across Ages Museum |
-| [Den 2]({{ '/2den/' | relative_url }}) | neděle 14. 3. | Tanuf / Nizwa | Jebel Shams, Balcony Walk, případně Via Ferrata, a Al Hamra |
+| [Den 1]({{ '/1den/' | relative_url }}) | sobota 13. 3. | Tanuf / Nizwa | Oman Across Ages, Jabrin, Bahla; při únavě po příletu muzeum vypustit |
+| [Den 2]({{ '/2den/' | relative_url }}) | neděle 14. 3. | Tanuf / Nizwa | Jebel Shams, Balcony Walk **nebo** Via Ferrata, Al Hamra |
 | [Den 3]({{ '/3den/' | relative_url }}) | pondělí 15. 3. | Tanuf / Nizwa | Jebel Akhdar — Diana's Point, Al Ayn a Village Walk |
-| [Den 4]({{ '/4den/' | relative_url }}) | úterý 16. 3. | Ras Al Jinz / Al Hadd | Wadi Bani Khalid, Sur a želvy v Ras Al Jinz |
-| [Den 5]({{ '/5den/' | relative_url }}) | středa 17. 3. | u pobřeží | Wadi Shab, Fins Beach, Bimmah a případně Bandar Khairan |
-| [Den 6]({{ '/6den/' | relative_url }}) | čtvrtek 18. 3. | Maskat | Velká mešita sultána Kábuse a Maskat |
-| [Den 7]({{ '/7den/' | relative_url }}) | pátek 19. 3. | Maskat | Daymaniyat — šnorchlování nebo potápění |
-| [Den 8]({{ '/8den/' | relative_url }}) | sobota 20. 3. | letiště MCT | Maskat, vrácení auta a noční odlet |
+| [Den 4]({{ '/4den/' | relative_url }}) | úterý 16. 3. | Ras Al Jinz / Al Hadd | Wadi Bani Khalid, krátce Sur, želvy |
+| [Den 5]({{ '/5den/' | relative_url }}) | středa 17. 3. | Bimmah / Qurayyat — potvrdit pin | Wadi Shab, Fins Beach a Bimmah |
+| [Den 6]({{ '/6den/' | relative_url }}) | čtvrtek 18. 3. | Seeb / Maskat | Bandar Al Khairan — loď, šnorchlování nebo kajaky |
+| [Den 7]({{ '/7den/' | relative_url }}) | pátek 19. 3. | Seeb / Maskat | Daymaniyat — šnorchlování nebo potápění |
+| [Den 8]({{ '/8den/' | relative_url }}) | sobota 20. 3. | Seeb / Maskat | Velká mešita ráno, Al Alam a pevnosti, vrácení auta |
 
 ## Checklist
 
 - [x] Stanovit termín a připravit návrh okruhu s mapou a noclehy.
 - [x] Zakoupit letenky v tarifu Saver za celkem 368 €.
-- [ ] Doplnit účastníky a rozpočet na ubytování, jídlo a aktivity.
-- [ ] Ověřit podmínky vstupu, potřebné doklady a zajistit cestovní pojištění.
-- [ ] Rezervovat auto 4×4; ověřit zavazadlový prostor, pojištění a podmínky pro horské přejezdy.
-- [ ] Rezervovat ubytování v Tanufu / Nizwě, Ras Al Jinz / Al Hadd, u pobřeží a v Maskatu; vybrat případné aktivity.
-- [ ] Doplnit časy přesunů a upravit náročnější dny.
-- [ ] Ověřit otevírací dobu a dostupnost služeb, včetně případného svátečního volna při příletu.
-- [ ] Naplánovat zázemí mezi vrácením auta a nočním odletem.
-- [ ] Připravit adaptér typu G, turistické boty, boty do vody, ochranu proti slunci a teplou vrstvu do hor.
-- [ ] Přibalit plavky, tričko do vody, potápěčskou masku, šnorchl, potápěčský počítač a vodotěsný obal na telefon.
-- [ ] Přibalit oblečení zakrývající ramena a kolena; do mešity dlouhé oblečení a pro ženy šátek na vlasy.
-- [ ] Před cestou ověřit počasí, připravit hotovost v OMR a uložit důležité kontakty.
+- [ ] Potvrdit 4×4, přesný čas převzetí/vrácení, pojištění, neomezené km a druhého řidiče.
+- [ ] Rezervovat noclehy v Tanufu, Ras Al Hadd, oblasti Bimmah/Qurayyat a Seebu.
+- [ ] Vybrat a potvrdit Ras Al Jinz, Bandar Al Khairan a Daymaniyat.
+- [ ] Ověřit konkrétní otevírací časy Oman Across Ages, Jabrin/Bahla a Velké mešity.
+- [ ] Stáhnout offline Omán v Mapy.com; koupit/aktivovat Omantel SIM nebo eSIM.
+- [ ] Přibalit adaptér typu G, pevné boty, boty do vody, plavky, tričko do vody, masku/šnorchl, ochranu proti slunci a vrstvu do hor.
+- [ ] Připravit oblečení zakrývající ramena a kolena; do mešity dlouhé oblečení a pro ženy šátek.
+
+Více k hotovosti, datům, řízení a vybavení: [praktické informace]({{ '/prakticke-informace/' | relative_url }}).

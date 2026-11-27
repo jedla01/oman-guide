@@ -5,26 +5,27 @@ nav_group: days
 permalink: /6den/
 nav_order: 7
 ---
-# Den 6 — Mešita sultána Kábuse a Maskat
+# Den 6 — Bandar Al Khairan a přesun do Seebu
 
 **Datum:** čtvrtek 18. března 2027  
-**Plánovaný nocleh:** Maskat — Al Dhalal Farmhouse (návrh, ne rezervace)
+**Plánovaný nocleh:** Seeb / Maskat — potvrdit ubytování 18.–20. 3.<br>
+**Auto:** přibližně **175 km / 2 h 35 min** z oblasti Bimmah/Qurayyat přes Bandar Al Khairan do Seebu
 
-Přesun do Maskatu a návštěva Velké mešity sultána Kábuse dopoledne.
+Samostatný den pro lodní program v [Bandar Al Khairan](https://www.google.com/maps/search/?api=1&query=Bandar+Al+Khairan+Oman): zátoky, pláže, šnorchlování a případně kajaky. Velká mešita je přesunuta na sobotu 20. 3.; její ranní turistické hodiny se s lodním dnem nekříží.
 
 ## Program
 
 | Část dne | Návrh |
 | --- | --- |
-| Ráno | Velká mešita sultána Kábuse — turistický vstup jen dopoledne; areál se zavírá v 11:00 |
-| Odpoledne | Program v Maskatu podle času a energie |
-| Večer | Ubytování v Maskatu |
+| Ráno | Přejezd z pobřežního ubytování do mariny / místa srazu |
+| Den | Loď, šnorchlování nebo kajak — potvrdit přesný čas, přístav, vybavení a storno |
+| Večer | Přejezd do Seebu / Maskatu, check-in na dvě noci |
 
 ## K doplnění a ověření
 
-- [ ] Ověřit aktuální turistickou návštěvní dobu mešity před cestou.
-- [ ] Dodržet oděv: muži dlouhé kalhoty; ženy dlouhé rukávy, dlouhé šaty či kalhoty a šátek.
-- [ ] Ověřit Al Dhalal Farmhouse pro 18.–20. 3. jako ubytování pro pět osob.
+- [ ] Vybrat operátora: [SeaOman](https://seaoman.com/), [Nomad Tours Oman](https://nomadtours.com/) nebo [Oman Sea Tour](https://omanseatour.com/).
+- [ ] Potvrdit sraz, délku, permit, vybavení, občerstvení, minimum osob a podmínky při větru/moři.
+- [ ] Potvrdit seebské ubytování pro 18.–20. 3.
 
 ## Rezervace a poznámky
 

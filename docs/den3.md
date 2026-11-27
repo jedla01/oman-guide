@@ -8,7 +8,8 @@ nav_order: 4
 # Den 3 — Jebel Akhdar
 
 **Datum:** pondělí 15. března 2027  
-**Plánovaný nocleh:** Tanuf / Nizwa
+**Plánovaný nocleh:** Tanuf / Nizwa<br>
+**Auto:** přibližně **190 km / 3 h 01 min**
 
 Den v pohoří Jebel Akhdar: vyhlídky, horské vesnice, terasy a falaj.
 
@@ -16,10 +17,10 @@ Den v pohoří Jebel Akhdar: vyhlídky, horské vesnice, terasy a falaj.
 
 | Část dne | Návrh |
 | --- | --- |
-| Ráno | Diana's Point — vyhlídka u Anantara Al Jabal Al Akhdar Resort |
+| Ráno | [Diana's Point](https://www.google.com/maps/search/?api=1&query=23.0717,57.6687) — vyhlídka u Anantara Al Jabal Al Akhdar Resort |
 | Dopoledne | Vesnice Al Ayn a krátká procházka mezi domy, terasami a zavlažovacími kanály |
 | Odpoledne | Village Walk: Al Ain → Ash Shirayjah → Sayq (cca 2 km, 1–1,5 hodiny) |
-| Večer | Falaj Al Khatmeen a návrat do Tanufu / Nizwy |
+| Večer | [Falaj Al Khatmeen / Birkat Al Mouz](https://www.google.com/maps/search/?api=1&query=Birkat+Al+Mouz+Oman) a návrat do Tanufu / Nizwy |
 
 ## K doplnění a ověření
 

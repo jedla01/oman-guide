@@ -165,6 +165,24 @@ body > .page-header {
 .main-content a { text-decoration: underline; }
 .main-content a:hover { color: #b51d30; }
 
+.main-content img {
+  display: block;
+  width: min(100%, 52rem);
+  height: auto;
+  margin: 1.5rem auto 0.35rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 24px rgba(0, 73, 46, 0.16);
+}
+
+.main-content img + em {
+  display: block;
+  max-width: 52rem;
+  margin: 0 auto 1.5rem;
+  color: #536b60;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
 .main-content table {
   display: block;
   width: 100%;
