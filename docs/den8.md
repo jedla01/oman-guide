@@ -1,30 +1,35 @@
 ---
 layout: default
-title: Den 8 — Daymaniyat / Maskat a odlet
-nav_group: days, potapeni
+title: Den 8
+nav_group: days
 permalink: /8den/
 nav_order: 9
 ---
-# Den 8 — Daymaniyat / Maskat a odlet
+# Den 8 — Velká mešita, starý Maskat a noční odlet
 
 **Datum:** sobota 20. března 2027  
-**Plánovaný nocleh:** Bez plánovaného noclehu — odlet v noci na 21. 3.
+**Plánovaný nocleh:** Seeb / Maskat do odjezdu na MCT<br>
+**Auto:** přibližně **110 km / 1 h 30 min**
 
-Poslední celý den: varianta šnorchlování u ostrovů Daymaniyat nebo program v Maskatu. V noci z 20. na 21. března přesun na letiště pro vybraný let **PC831 ve 04:15 dne 21. 3.** Návrat do Prahy přes SAW ve **13:30**. [Rozpis letů]({{ '/' | relative_url }}#letenky).
+Velká mešita sultána Kábuse je první bod dne. Přijet kolem 08:00 a před cestou ověřit aktuální turistické návštěvní hodiny; páteční návštěva pro turisty nebývá možná. Večer vrácení auta a přesun na letiště před odletem **PC831 ve 04:15 dne 21. 3.**
 
 ## Program
 
 | Část dne | Návrh |
 | --- | --- |
-| Ráno | Daymaniyat — navržená varianta, nebo Maskat |
-| Odpoledne | Dokončení programu v Maskatu podle času letu |
-| Večer | Plánované vrácení auta Sixt ve 20:00 na letišti MCT — čas potvrdit; odlet v neděli 21. 3. ve 04:15 |
+| Ráno | [Velká mešita sultána Kábuse](https://www.google.com/maps/search/?api=1&query=Sultan+Qaboos+Grand+Mosque+Muscat) — vstup a oděv ověřit před cestou |
+| Dopoledne / odpoledne | [Al Alam Palace](https://www.google.com/maps/search/?api=1&query=Al+Alam+Palace+Muscat) zvenku, Al Jalali a Al Mirani z okolí |
+| Večer | Palivo, fotodokumentace auta, vrácení podle instrukcí půjčovny; odjezd na MCT přibližně 00:45–01:00 |
+
+![Velká mešita sultána Kábuse]({{ '/assets/images/sultan-qaboos-mosque.jpg' | relative_url }})
+*Velká mešita sultána Kábuse. [Foto: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Muscat,_moschea_del_sultano_qaboos,_cortile,_volta_decorata.jpg)*
 
 ## K doplnění a ověření
 
-- [ ] Potvrdit rezervaci letu PC831 ve 04:15 dne 21. 3. a naplánovat příjezd na letiště.
-- [ ] Ověřit dostupnost, podmínky a čas návratu výletu na Daymaniyat.
-- [ ] Potvrdit čas a přesné místo vrácení auta Sixt na letišti MCT a naplánovat zázemí od vrácení ve 20:00 do odletu ve 04:15 ([nabídka pronájmu]({{ '/' | relative_url }}#auto)).
+- [ ] Ověřit aktuální turistickou návštěvní dobu a pravidla mešity.
+- [ ] Dress code: muži dlouhé kalhoty; ženy dlouhé rukávy, dlouhé kalhoty/šaty a šátek.
+- [ ] Potvrdit přesné vrácení auta a postup mimo otevírací dobu.
+- [ ] Před vrácením nafotit auto ze všech stran a zkontrolovat depozit.
 
 ## Rezervace a poznámky
 
