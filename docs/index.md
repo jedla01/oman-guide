@@ -22,7 +22,9 @@ nav_order: 1
 
 ### Mapa cesty {#mapa}
 
-<iframe src="https://drawonamap.com/embed/m/9lvWDTCq" title="Mapa cesty po Ománu" width="100%" height="420" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allow="geolocation" allowfullscreen></iframe>
+<div class="map-embed">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d939088.1811832621!2d57.839240462499994!3d23.15876609368754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1scs!2scz!4v1796656868351!5m2!1scs!2scz" title="Mapa cesty po Ománu" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
 
 ## Letenky
 
