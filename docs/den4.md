@@ -8,7 +8,7 @@ nav_order: 5
 # Den 4 — Wadi Bani Khalid, Sur a Ras Al Jinz
 
 **Datum:** úterý 16. března 2027  
-**Plánovaný nocleh:** Ras Al Jinz / Al Hadd — potvrdit konkrétní ubytování<br>
+**Plánovaný nocleh:** Ras Al Hadd Guest House (návrh, ne rezervace)<br>
 **Auto:** přibližně **358 km / 5 h 47 min** čistého řízení
 
 > **Nejnáročnější přejezd celé cesty.** Odjezd z Tanufu nejpozději kolem 06:30. Ve Wadi Bani Khalid ponechat 2–3 hodiny a Sur brát jen jako krátkou zastávku; jinak hrozí pozdní příjezd na večerní želvy.
@@ -28,7 +28,7 @@ nav_order: 5
 ## K doplnění a ověření
 
 - [ ] Rezervovat [Ras Al Jinz Turtle Reserve](https://rasaljinz-turtlereserve.com/) a zvolit večerní nebo ranní termín.
-- [ ] Potvrdit nocleh 16.–17. 3. a parkování.
+- [ ] Ověřit Ras Al Hadd Guest House pro noc 16.–17. 3., parkování a vzdálenost k odjezdu na želvy.
 - [ ] Na Wadi Bani Khalid přibalit boty do vody; jeskyně Muqal vyžaduje plavání a pohyb po kamenech.
 
 ## Rezervace a poznámky
