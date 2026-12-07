@@ -6,7 +6,7 @@ nav_order: 1
 ---
 # Omán 2027
 
-**Pracovní plán — letenky v tarifu Saver jsou zakoupené; auto, ubytování a aktivity nejsou rezervované.**
+**Pracovní plán — letenky jsou zakoupené; pro auto NAB je přijato předběžné potvrzení rezervace. Ubytování a aktivity nejsou rezervované.**
 
 [Letenky](#letenky) · [Půjčení auta](#auto) · [Kilometry](#kilometry-a-realnost-planu) · [Program](#program-po-dnech) · [Prakticky]({{ '/prakticke-informace/' | relative_url }}) · [Checklist](#checklist)
 
@@ -58,14 +58,15 @@ Výběr konkrétních sedadel je poměrně drahý. Pokud si za něj nepřiplatí
 
 ## Půjčení auta {#auto}
 
-**Preferovaná nabídka — rezervace nepotvrzená.** NAB předběžně potvrdil, že **Nissan X-Trail 2.5 L 4WD nebo srovnatelný vůz** je vhodný a povolený pro Jebel Akhdar.
+**Předběžné potvrzení rezervace přijato.** Potvrzení NAB je uložené v přeposlaném e-mailu; podrobná cenová kalkulace, rezervační údaje a osobní data se na stránce nezobrazují.
 
 <table class="key-value-table">
   <tbody>
     <tr><th scope="row">Půjčovna</th><td>NAB Rent A Car</td></tr>
-    <tr><th scope="row">Auto</th><td>Nissan X-Trail 2.5 L 4WD nebo srovnatelný</td></tr>
-    <tr><th scope="row">Předběžná cena</th><td>185,540 OMR za 7 dní včetně DPH; nabídka není finální rezervace</td></tr>
-    <tr><th scope="row">Ještě potvrdit</th><td>časné převzetí na MCT 13. 3., vrácení ve městě 20. 3., neomezené km, CDW, druhý řidič a přesnou celkovou cenu</td></tr>
+    <tr><th scope="row">Auto</th><td>Nissan X-Trail 2.5 L 4WD</td></tr>
+    <tr><th scope="row">Stav</th><td>Předběžné potvrzení rezervace přijato</td></tr>
+    <tr><th scope="row">Převzetí</th><td>Muscat International Airport, 13. 3. 2027 v 04:00</td></tr>
+    <tr><th scope="row">Vrácení</th><td>Muscat International Airport, 21. 3. 2027 ve 02:00 — požadovaná oprava potvrzení NAB</td></tr>
     <tr><th scope="row">Proč 4×4</th><td>Jebel Akhdar; ověřit i pravidla pro všechny nezpevněné úseky</td></tr>
   </tbody>
 </table>
@@ -107,7 +108,7 @@ Konkrétní hotely a aktivity zatím nejsou rezervované. Podrobný plán otevř
 
 - [x] Stanovit termín a připravit návrh okruhu s mapou a noclehy.
 - [x] Zakoupit letenky v tarifu Saver za celkem 368 €.
-- [ ] Potvrdit 4×4, přesný čas převzetí/vrácení, pojištění, neomezené km a druhého řidiče.
+- [ ] Získat od NAB opravené potvrzení s vrácením auta na MCT 21. 3. ve 02:00; původní e-mail uvádí nesprávně 20. 3. ve 04:00.
 - [ ] Rezervovat noclehy v Tanufu, Ras Al Hadd, oblasti Bimmah/Qurayyat a Seebu.
 - [ ] Vybrat a potvrdit Ras Al Jinz, Bandar Al Khairan a Daymaniyat.
 - [ ] Ověřit konkrétní otevírací časy Oman Across Ages, Jabrin/Bahla a Velké mešity.

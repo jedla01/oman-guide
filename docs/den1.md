@@ -11,7 +11,7 @@ nav_order: 2
 **Plánovaný nocleh:** Tanuf / Nizwa — The Pool Villa Tanuf (návrh, ne rezervace)<br>
 **Auto:** přibližně **237 km / 3 h 03 min** při plné trase
 
-Po příletu letem **PC830 ve 03:10** vyzvednutí 4×4, hotovost, data a voda na cestu. Plná varianta zahrnuje Oman Across Ages Museum, Jabrin Castle, Bahla Fort, případně Nizwa Fort a centrální souq, a dojezd do Tanufu.
+Po příletu letem **PC830 ve 03:10** převzetí předběžně potvrzeného Nissan X-Trail 2.5 L 4WD od NAB na MCT, hotovost, data a voda na cestu. Plná varianta zahrnuje Oman Across Ages Museum, Jabrin Castle, Bahla Fort, případně Nizwa Fort a centrální souq, a dojezd do Tanufu.
 
 > Po nočním letu je program ambiciózní. Pokud skupina nebude odpočatá nebo muzeum nebude otevírat v rozumný čas, vynechat Oman Across Ages a dát přednost bezpečnému příjezdu do Tanufu.
 
@@ -29,7 +29,7 @@ Po příletu letem **PC830 ve 03:10** vyzvednutí 4×4, hotovost, data a voda na
 
 ## K doplnění a ověření
 
-- [ ] Potvrdit převzetí auta po příletu a otevírací dobu muzea a pevností.
+- [ ] Zkontrolovat převzetí auta na MCT v 04:00; detailní předávací údaje jsou jen v potvrzovacím e-mailu.
 - [ ] Ověřit The Pool Villa Tanuf pro 13.–16. 3. a počet ložnic pro pět osob.
 
 ## Rezervace a poznámky
