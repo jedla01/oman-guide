@@ -8,7 +8,7 @@ nav_order: 9
 # Den 8 — Velká mešita, starý Maskat a noční odlet
 
 **Datum:** sobota 20. března 2027  
-**Plánovaný nocleh:** Seeb / Maskat do odjezdu na MCT<br>
+**Plánovaný nocleh:** Villa Seeb 2 min walk to the beach (návrh, ne rezervace) do odjezdu na MCT<br>
 **Auto:** přibližně **110 km / 1 h 30 min**
 
 Velká mešita sultána Kábuse je první bod dne. Přijet kolem 08:00 a před cestou ověřit aktuální turistické návštěvní hodiny; páteční návštěva pro turisty nebývá možná. Večer vrácení auta a přesun na letiště před odletem **PC831 ve 04:15 dne 21. 3.**

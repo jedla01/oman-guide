@@ -8,7 +8,7 @@ nav_order: 7
 # Den 6 — Bandar Al Khairan a přesun do Seebu
 
 **Datum:** čtvrtek 18. března 2027  
-**Plánovaný nocleh:** Seeb / Maskat — potvrdit ubytování 18.–20. 3.<br>
+**Plánovaný nocleh:** Villa Seeb 2 min walk to the beach (návrh, ne rezervace), 18.–20. 3.<br>
 **Auto:** přibližně **175 km / 2 h 35 min** z oblasti Bimmah/Qurayyat přes Bandar Al Khairan do Seebu
 
 Samostatný den pro lodní program v [Bandar Al Khairan](https://www.google.com/maps/search/?api=1&query=Bandar+Al+Khairan+Oman): zátoky, pláže, šnorchlování a případně kajaky. Velká mešita je přesunuta na sobotu 20. 3.; její ranní turistické hodiny se s lodním dnem nekříží.
@@ -25,7 +25,7 @@ Samostatný den pro lodní program v [Bandar Al Khairan](https://www.google.com/
 
 - [ ] Vybrat operátora: [SeaOman](https://seaoman.com/), [Nomad Tours Oman](https://nomadtours.com/) nebo [Oman Sea Tour](https://omanseatour.com/).
 - [ ] Potvrdit sraz, délku, permit, vybavení, občerstvení, minimum osob a podmínky při větru/moři.
-- [ ] Potvrdit seebské ubytování pro 18.–20. 3.
+- [ ] Ověřit Villa Seeb 2 min walk to the beach pro 18.–20. 3., počet ložnic, parkování a podmínky pozdního odjezdu.
 
 ## Rezervace a poznámky
 

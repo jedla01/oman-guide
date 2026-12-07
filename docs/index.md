@@ -94,14 +94,14 @@ Konkrétní hotely a aktivity zatím nejsou rezervované. Podrobný plán otevř
 
 | Den | Datum | Plánovaný nocleh | Hlavní program |
 | --- | --- | --- | --- |
-| [Den 1]({{ '/1den/' | relative_url }}) | sobota 13. 3. | Tanuf / Nizwa | Oman Across Ages, Jabrin, Bahla; při únavě po příletu muzeum vypustit |
+| [Den 1]({{ '/1den/' | relative_url }}) | sobota 13. 3. | Tanuf / Nizwa | Oman Across Ages, Jabrin a Bahla; Nizwa Fort a souq jen při dostatku času; při únavě muzeum vypustit |
 | [Den 2]({{ '/2den/' | relative_url }}) | neděle 14. 3. | Tanuf / Nizwa | Jebel Shams, Balcony Walk **nebo** Via Ferrata, Al Hamra |
 | [Den 3]({{ '/3den/' | relative_url }}) | pondělí 15. 3. | Tanuf / Nizwa | Jebel Akhdar — Diana's Point, Al Ayn a Village Walk |
-| [Den 4]({{ '/4den/' | relative_url }}) | úterý 16. 3. | Ras Al Jinz / Al Hadd | Wadi Bani Khalid, krátce Sur, želvy |
-| [Den 5]({{ '/5den/' | relative_url }}) | středa 17. 3. | Bimmah / Qurayyat — potvrdit pin | Wadi Shab, Fins Beach a Bimmah |
-| [Den 6]({{ '/6den/' | relative_url }}) | čtvrtek 18. 3. | Seeb / Maskat | Bandar Al Khairan — loď, šnorchlování nebo kajaky |
-| [Den 7]({{ '/7den/' | relative_url }}) | pátek 19. 3. | Seeb / Maskat | Daymaniyat — šnorchlování nebo potápění |
-| [Den 8]({{ '/8den/' | relative_url }}) | sobota 20. 3. | Seeb / Maskat | Velká mešita ráno, Al Alam a pevnosti, vrácení auta |
+| [Den 4]({{ '/4den/' | relative_url }}) | úterý 16. 3. | Ras Al Hadd Guest House *(návrh)* | Wadi Bani Khalid, krátce Sur, želvy |
+| [Den 5]({{ '/5den/' | relative_url }}) | středa 17. 3. | كرفان غسق ضباب المميز *(návrh)* | Wadi Shab, Fins Beach a Bimmah |
+| [Den 6]({{ '/6den/' | relative_url }}) | čtvrtek 18. 3. | Villa Seeb *(návrh)* | Bandar Al Khairan — loď, šnorchlování nebo kajaky |
+| [Den 7]({{ '/7den/' | relative_url }}) | pátek 19. 3. | Villa Seeb *(návrh)* | Daymaniyat — šnorchlování nebo potápění |
+| [Den 8]({{ '/8den/' | relative_url }}) | sobota 20. 3. | Villa Seeb *(návrh)* | Velká mešita ráno, Al Alam a pevnosti, vrácení auta |
 
 ## Checklist
 

@@ -8,7 +8,7 @@ nav_order: 8
 # Den 7 — Daymaniyat
 
 **Datum:** pátek 19. března 2027  
-**Plánovaný nocleh:** Seeb / Maskat<br>
+**Plánovaný nocleh:** Villa Seeb 2 min walk to the beach (návrh, ne rezervace)<br>
 **Auto:** přibližně **21 km / 20 min** transferů mezi hotelem a Al Mouj Marina
 
 Celodenní výlet na ostrovy Daymaniyat z Al Mouj Marina. Možností je šnorchlování nebo [potápění]({{ '/potapeni/' | relative_url }}).
